@@ -4,10 +4,10 @@ type Link = {
 };
 
 export const links: Link[] = [
-  { href: "/", title: "work" },
-  { href: "/", title: "agency" },
-  { href: "/", title: "services" },
-  { href: "/", title: "blog" },
-  { href: "/", title: "culture" },
-  { href: "/", title: "contact" },
+  { href: "/#services", title: "services" },
+  { href: "/#why-us", title: "why us" },
+  { href: "/#gallery", title: "gallery" },
+  { href: "/#testimonials", title: "testimonials" },
+  { href: "/#faq", title: "faq" },
+  { href: "/contact", title: "contact" },
 ];

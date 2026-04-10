@@ -8,23 +8,23 @@ export type Skill = {
 export const skills: Skill[] = [
   {
     id: "01",
-    title: "Creativity",
+    title: "Experience",
     description:
-      "Stunning, one-of-a-kind digital design that captures attention without compromising technical load times or security",
+      "Over 15 years of professional AeroClean cleaning experience. Our certified technicians have cleaned thousands of systems across residential and commercial properties.",
     imgUrl: "/home/skill/bento3.webp",
   },
   {
     id: "02",
-    title: "Verification",
+    title: "Certification",
     description:
-      "Every solution is built on verifiable code and logic-driven standards. We deliver transparent, intuitive experiences that build irrefutable user confidence",
+      "All our technicians are fully certified and trained. We follow NADCA standards and industry best practices for thorough, professional cleaning.",
     imgUrl: "/home/skill/creative-web-design.webp",
   },
   {
     id: "03",
-    title: "Growth",
+    title: "Satisfaction",
     description:
-      "Solutions built to drive specific metrics and conversions, giving you a measurable, logic-driven advantage over the competition.",
+      "We guarantee your satisfaction with every service. If you're not completely happy with our work, we'll make it right - no questions asked.",
     imgUrl: "/home/skill/back-end.webp",
   },
 ];

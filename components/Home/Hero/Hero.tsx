@@ -30,19 +30,20 @@ const Hero = () => {
       className="max-w-9xl 2xl:max-w-10xl px-7-percent 2xl:px-7.5-percent mx-auto grid min-h-screen w-full grid-cols-12 content-end gap-x-3 lg:content-center"
     >
       <h1 className="font-display col-span-12 mt-26 h-fit text-6xl text-black lg:col-start-1 lg:col-end-7 lg:mt-0 lg:text-[9rem] lg:leading-[calc(9.6875rem*1.2)] 2xl:text-[13.5rem] 2xl:leading-[calc(13.5rem*1.2)]">
-        <span className="heading inline-block translate-y-full">Creation</span>
+        <span className="heading inline-block translate-y-full">Breathe</span>
       </h1>
       <h1 className="font-display col-span-12 h-fit overflow-hidden text-6xl text-black lg:col-start-3 lg:col-end-12 lg:text-[9rem] lg:leading-[calc(9.6875rem*1.2)] 2xl:text-[13.5rem] 2xl:leading-[calc(13.5rem*1.2)]">
-        <span className="heading inline-block translate-y-full">without</span>
+        <span className="heading inline-block translate-y-full">Cleaner</span>
       </h1>
       <h1 className="font-display col-span-12 h-fit overflow-hidden text-6xl text-black lg:col-start-1 lg:col-end-9 lg:text-[9.6875rem] lg:leading-[calc(9.6875rem*1.2)] 2xl:text-[13.5rem] 2xl:leading-[calc(13.5rem*1.2)]">
-        <span className="heading inline-block translate-y-full">Limits</span>
+        <span className="heading inline-block translate-y-full">Air</span>
       </h1>
       <div className="col-span-12 mx-auto mt-6 flex w-full max-w-[320px] flex-col items-center justify-center lg:col-start-9 lg:col-end-13 lg:mt-0 2xl:max-w-[450px]">
         <h2 className="description text-xl opacity-0 2xl:text-2xl">
-        We craft intelligent, <br></br>
-        high-impact digital architecture and market <br></br> strategy for company in need <br></br>
-        <strong>with zero limits.</strong>
+          Professional AeroClean services for <br></br>
+          healthier homes and businesses. <br></br>Improving air quality{" "}
+          <br></br>
+          <strong>one vent at a time.</strong>
         </h2>
       </div>
       {/* <div className="logos 3xl:-translate-x-1/2 3xl:left-1/2 3xl:w-full col-span-12 mt-9 flex gap-4 pb-6 opacity-0 lg:absolute lg:bottom-[26px] lg:left-[26px] lg:mt-0 lg:h-[35px] lg:gap-8 lg:pb-0 2xl:h-[44px] 2xl:max-w-[2450px] 2xl:gap-6">

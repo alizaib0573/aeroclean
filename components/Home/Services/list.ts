@@ -7,30 +7,42 @@ export type List = {
 
 export const lists: List[] = [
   {
-    heading: "Web design & development",
+    heading: "Residential AeroClean",
     techs: [
-      "Creative web design",
-      "Web development",
-      "Copywriting",
-      "E-commerce",
-      "Wordpress",
+      "Complete system cleaning",
+      "Dryer vent cleaning",
+      "AC coil cleaning",
+      "Filter replacement",
+      "Sanitization",
     ],
     description:
-      "Crafting digital experiences where beauty meets ROI, turning heads and unlocking revenue potential with every click.",
+      "Comprehensive AeroClean cleaning for your home, removing dust, allergens, and contaminants to ensure cleaner air for your family.",
     videoSrc: "/home/services/0.mp4",
   },
   {
-    heading: "AI & Blockchain",
-    techs: ["Solana", "Automization", "ETHEREUM","Generation"],
+    heading: "Commercial HVAC Services",
+    techs: [
+      "Large-scale systems",
+      "Preventive maintenance",
+      "Ductwork repair",
+      "Air quality testing",
+      "Compliance",
+    ],
     description:
-      "Building custom AI frameworks and secure Blockchain infrastructure for brands who demand market dominance and refuse to operate within outdated boundaries.",
+      "Professional HVAC maintenance for offices, retail spaces, and commercial buildings. Keep your business environment healthy and efficient.",
     videoSrc: "/home/services/2.mp4",
   },
   {
-    heading: "Digital Marketing",
-    techs: ["Motion graphic", "Creative campaigns", "Marketing support"],
+    heading: "Industrial Cleaning",
+    techs: [
+      "Factory systems",
+      "Warehouse ventilation",
+      "Industrial filtration",
+      "Heavy-duty cleaning",
+      "Safety compliance",
+    ],
     description:
-      "Delivering eye-catching motion graphics and campaigns that earn attention, spark emotion and increase conversions.",
+      "Specialized cleaning solutions for industrial facilities. We handle complex HVAC systems with expertise and safety protocols.",
     videoSrc: "/home/services/1.mp4",
   },
 ];

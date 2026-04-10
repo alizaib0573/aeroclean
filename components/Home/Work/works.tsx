@@ -25,42 +25,38 @@ export type Work = {
 
 export const works: Work[] = [
   {
-    heading: "Website",
-    subheading: "The End of 'Good Enough'",
+    heading: "Residential",
+    subheading: "Clean Homes, Happy Families",
     description:
-      "Why just build a website when you can engineer a digital domain? We craft high-impact frontends that annihilate the competition and convert users with uncompromising design and speed.",
+      "Complete AeroClean cleaning for homes of all sizes. We remove dust, allergens, and contaminants, giving your family cleaner, healthier air to breathe every day.",
     imgSrc: "/home/work/tech-main-1.jpg",
     marqueeColor: "#ffffff",
     gradient: { to: "#7427ff", from: "#002aff" },
     details: [
       {
-        heading: "Sprite",
-        description:
-          "",
+        heading: "Single Family Homes",
+        description: "",
         imgSrc: "/home/work/tech-detail-1-1.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/sprite.mp4",
       },
       {
-        heading: "Addidas",
-        description:
-          "",
+        heading: "Apartments",
+        description: "",
         imgSrc: "/home/work/tech-detail-1-2.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/addidas.mp4",
       },
       {
-        heading: "Lotte Castle",
-        description:
-          "",
+        heading: "Townhouses",
+        description: "",
         imgSrc: "/home/work/tech-detail-1-3.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/lotte.mp4",
       },
       {
-        heading: "Cloud Castle",
-        description:
-          "",
+        heading: "Luxury Homes",
+        description: "",
         imgSrc: "/home/work/tech-detail-1-4.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/cloudcastle.mp4",
@@ -68,37 +64,36 @@ export const works: Work[] = [
     ],
   },
   {
-    heading: "AI & Blockchain",
-    subheading: "Creating the Future Domain",
+    heading: "Commercial",
+    subheading: "Healthy Workspaces",
     description:
-      "We master the future stack. Blending AI's intelligence with Blockchain's integrity, we deliver the next generation of verifiable, self-optimizing platforms.",
+      "Professional AeroClean services for offices, retail spaces, and commercial buildings. Maintain a healthy environment for your employees and customers.",
     imgSrc: "/home/work/new-normal-main-1.jpg",
     marqueeColor: "#000000",
     gradient: { to: "#d6fe51", from: "#68d840" },
     details: [
       {
-        heading: "Dron Link",
+        heading: "Office Buildings",
         description: "",
         imgSrc: "/home/work/new-normal-detail-1-1.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/dron.mp4",
       },
       {
-        heading: "Meta NFT",
-        description:
-          "",
+        heading: "Restaurants",
+        description: "",
         imgSrc: "/home/work/new-normal-detail-1-2.jpg",
         isPlayActive: true,
         videoSrc: "/work/video/meta.mp4",
       },
       {
-        heading: "Youtube automization (hidden)",
+        heading: "Medical Facilities",
         description: "",
         imgSrc: "/home/work/new-normal-detail-1-3.jpg",
         isPlayActive: false,
       },
       {
-        heading: "Exchange market",
+        heading: "Warehouses",
         description: "",
         imgSrc: "/home/work/new-normal-detail-1-4.jpg",
         isPlayActive: true,

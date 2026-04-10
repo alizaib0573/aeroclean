@@ -5,35 +5,33 @@ export type Question = {
 
 export const questions: Question[] = [
   {
-    question: "How much does web design and development typically cost?",
+    question: "How much does AeroClean cleaning typically cost?",
     answer:
-      "The majority of our projects sit between £30k and £150k, but project costs will depend on the final scope of work and vary from project to project. We generally have a minimum project size of £25k and prefer to agree a fixed cost with agreed milestone payments.",
+      "Our residential AeroClean cleaning services typically range from $299 to $599, depending on the size of your home and the complexity of your HVAC system. Commercial services vary based on the size of the building and number of vents. We offer free estimates so you know exactly what to expect before we start.",
   },
   {
-    question: "How long does a project usually take?",
+    question: "How long does an AeroClean cleaning take?",
     answer:
-      "A web design and build project can last around 12-14 weeks, whereas brand-into-website-and-marketing can take 6 months or more. There are always ways to consider business objectives (such as phased launches) so even if your timescales don’t work with this, it’s always worth reaching out. Expect clear milestones and a timeline that respects your urgency, without ever skimping on the quality that makes your site distinctly you.",
+      "A typical residential AeroClean cleaning takes 2-4 hours depending on the size of your home and the complexity of your ductwork. Commercial jobs may take longer. We work efficiently while ensuring thorough cleaning of every vent and duct section.",
   },
   {
-    question: "Can your creative agency accommodate tight deadlines?",
+    question: "How often should I have my AeroCleans cleaned?",
     answer:
-      "Sure thing! We’re ready to mobilise our design and development teams, prioritising the essentials to turn your dream site from a fast-approaching deadline into a reality. Flexibility and focus are our middle names, ensuring your project crosses the finish line.",
+      "We recommend residential AeroClean cleaning every 3-5 years. However, you may need more frequent cleaning if you have pets, allergies, recently renovated, or live in a dusty area. We can assess your specific situation and recommend a personalized schedule.",
   },
   {
-    question: "What ongoing support and maintenance do you offer post-launch?",
+    question: "Do you offer emergency or weekend services?",
     answer:
-      "SiteCare is a huge part of what we offer here at KOTA. Think of us as the guardians of your digital home, offering a suite of post-launch support and maintenance services to ensure your website continues to thrive. From regular updates to performance tuning, we’re on hand to keep your site smooth, secure, and evolving along with your brand. You can read more about SiteCare.",
+      "Yes! We understand that clean air is important every day. We offer flexible scheduling including evenings and weekends. Emergency services are available for urgent situations like mold discovery or system failures.",
   },
   {
-    question:
-      "How do you handle revisions and feedback during the design process?",
+    question: "What are the signs that my AeroCleans need cleaning?",
     answer:
-      "Your feedback is the secret sauce in our design process. We welcome your thoughts, tweaks, and “aha” moments, incorporating them into each iteration to ensure the end product is nothing short of perfection. Our process is built on collaboration, making sure your voice is heard loud and clear at every turn.",
+      "Look out for visible dust around vents, musty odors when the HVAC runs, increased allergy symptoms, uneven airflow between rooms, and higher than normal energy bills. If you notice any of these signs, it's time to schedule a professional inspection.",
   },
   {
-    question:
-      "Are there additional costs for digital marketing services integrated into web projects?",
+    question: "Are you licensed and insured?",
     answer:
-      "Integrating our digital marketing services into your web project is like adding rocket fuel to your online presence. We offer clear, upfront pricing for any add-on services, ensuring you know exactly what to expect—no surprises. Whether part of a package deal or a la carte, we tailor our digital marketing solutions to fit your budget and goals. Get in touch to find out more!",
+      "Absolutely. We are fully licensed, bonded, and insured. All our technicians are NADCA certified and undergo regular training. Your home and property are protected with our comprehensive coverage. Copies of our credentials are available upon request.",
   },
 ];

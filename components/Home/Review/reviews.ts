@@ -1,10 +1,10 @@
 export const reviews = [
   {
-    companyLogo: "/home/hero-logos/digital-agency.svg",
-    name: "Joe Ann Bteish",
+    companyLogo: "/home/hero-logos/clutch.svg",
+    name: "Sarah Johnson",
   },
-  { companyLogo: "/home/hero-logos/clutch.svg", name: "Bachar Kaawah" },
-  { companyLogo: "/home/hero-logos/awwwards.svg", name: "Afaq Seyidova" },
-  { companyLogo: "/home/hero-logos/cssda.svg", name: "Umair Kaayidova" },
-  { companyLogo: "/home/hero-logos/clutch.svg", name: "Unknown Person" },
+  { companyLogo: "/home/hero-logos/awwwards.svg", name: "Michael Chen" },
+  { companyLogo: "/home/hero-logos/cssda.svg", name: "Emily Davis" },
+  { companyLogo: "/home/hero-logos/clutch.svg", name: "Robert Wilson" },
+  { companyLogo: "/home/hero-logos/awwwards.svg", name: "Lisa Thompson" },
 ];

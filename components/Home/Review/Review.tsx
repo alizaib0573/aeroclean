@@ -7,7 +7,10 @@ import { Volume } from "./Svgs";
 
 const Review = () => {
   return (
-    <section className="max-w-9xl 2xl:max-w-10xl mx-auto flex max-h-screen min-h-screen w-full items-center justify-center lg:px-0">
+    <section
+      id="testimonials"
+      className="max-w-9xl 2xl:max-w-10xl mx-auto flex max-h-screen min-h-screen w-full items-center justify-center lg:px-0"
+    >
       <Swiper
         breakpoints={{
           768: {

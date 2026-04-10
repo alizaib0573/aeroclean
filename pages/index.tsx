@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Kota Application</title>
+        <title>AeroClean</title>
       </Head>
       <video
         className="fixed inset-0 -z-10 h-full w-full object-cover"

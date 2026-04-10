@@ -4,7 +4,7 @@ import { skills } from "./skills";
 
 const Skill = () => {
   return (
-    <div className="overflow-x-hidden pb-6 lg:pb-36">
+    <div id="why-us" className="overflow-x-hidden pb-6 lg:pb-36">
       <section className="max-w-9xl 2xl:max-w-10xl 2xl:px-7.5-percent lg:px-7-percent mx-auto flex flex-col px-[26px] lg:min-h-screen">
         <DisplayText />
         <div className="flex flex-col">

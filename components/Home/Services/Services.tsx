@@ -43,6 +43,7 @@ const Services = () => {
 
   return (
     <section
+      id="services"
       ref={container}
       className="max-w-9xl 2xl:max-w-10xl 2xl:px-7.5-percent mx-auto pb-6"
     >
